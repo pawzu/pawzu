@@ -1,11 +1,11 @@
 
 <div align="center">
-<img src="https://file.garden/an64hms_LR8WfCYE/IMG_5894.png" />
+<img src="https://file.garden/an64hms_LR8WfCYE/IMG_6153.png" />
 
 </div>
 
 <p align="center">
-<a href="https://hits.sh/github.com/pawzu/"><img alt="Hits" src="https://hits.sh/github.com/pawsnack.svg?style=for-the-badge&label=BAIT%20!&color=E8E3C9&labelColor=E8E3C9"/></a>
+<a href="https://hits.sh/github.com/pawzu/"><img alt="Hits" src="https://hits.sh/github.com/pawsnack.svg?style=for-the-badge&label=BAIT%20!&color=EDEBDF&labelColor=EDEBDF"/></a>
 
 </div>
 
@@ -13,11 +13,11 @@
 
 
 <div align="center">
-<img src="https://file.garden/an64hms_LR8WfCYE/IMG_5896.png" />
+<img src="https://file.garden/an64hms_LR8WfCYE/IMG_6152.png" />
 
 </div>
 
 <div align="center">
-<img src="https://file.garden/an64hms_LR8WfCYE/IMG_5894.png" />
+<img src="https://file.garden/an64hms_LR8WfCYE/IMG_6153.png" />
 
 </div>
